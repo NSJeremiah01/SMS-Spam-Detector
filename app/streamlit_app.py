@@ -210,7 +210,7 @@ if page == "Message Analyzer":
     )
 
     analyze = st.button(
-        "🔍 Analyze Message",
+        "Analyze Message",
         type="primary",
         use_container_width=True
     )
