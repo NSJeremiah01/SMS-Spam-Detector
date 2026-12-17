@@ -666,7 +666,7 @@ elif page == "Model Intelligence":
 
 elif page == "About Project":
 
-    st.markdown("## 🛡️ About SMS Threat Intelligence")
+    st.markdown("## About SMS Threat Intelligence")
     st.write(
         "An intelligent SMS screening platform that combines "
         "machine learning, natural language processing and "
@@ -675,7 +675,7 @@ elif page == "About Project":
 
     st.divider()
 
-    st.markdown("### 🎯 Project Overview")
+    st.markdown("### Project Overview")
 
     st.write("""
     SMS Threat Intelligence was developed to demonstrate how
@@ -687,7 +687,7 @@ elif page == "About Project":
     SMS Spam Collection dataset.
     """)
 
-    st.markdown("### ⚙️ Technology Stack")
+    st.markdown("### Technology Stack")
 
     technologies = {
         "Programming Language": "Python",
@@ -704,7 +704,7 @@ elif page == "About Project":
 
     st.divider()
 
-    st.markdown("### 📈 Model Performance")
+    st.markdown("### Model Performance")
 
     col1, col2, col3 = st.columns(3)
 
@@ -716,7 +716,7 @@ elif page == "About Project":
         "Evaluation results from the original held-out test dataset."
     )
 
-    st.markdown("### 🚀 Key Features")
+    st.markdown("### Key Features")
 
     features = [
         "Individual SMS classification",
@@ -732,7 +732,7 @@ elif page == "About Project":
 
     st.divider()
 
-    st.markdown("### ⚠️ Limitations")
+    st.markdown("### Limitations")
 
     st.write("""
     - Predictions are not guarantees that a message is safe or malicious.
@@ -746,7 +746,7 @@ elif page == "About Project":
         "and should not replace professional security or fraud detection systems."
     )
 
-    st.markdown("### 👨‍💻 Project Information")
+    st.markdown("### Project Information")
 
     st.write("**Project:** SMS Threat Intelligence Suite")
     st.write("**Domain:** Machine Learning and Natural Language Processing")
